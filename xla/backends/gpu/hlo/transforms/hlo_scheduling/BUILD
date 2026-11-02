@@ -152,6 +152,7 @@ cc_library(
         "//xla/backends/gpu/hlo/transforms/collectives:collective_domain",
         "//xla/backends/gpu/hlo/transforms/collectives:collective_ops_utils",
         "//xla/hlo/ir:hlo",
+        "//xla/hlo/transforms/hlo_scheduling:latency_estimator",
         "//xla/hlo/transforms/hlo_scheduling:latency_hiding_scheduler",
         "//xla/hlo/transforms/hlo_scheduling:profile_guided_latency_estimator",
         "//xla/hlo/utils:hlo_query",
